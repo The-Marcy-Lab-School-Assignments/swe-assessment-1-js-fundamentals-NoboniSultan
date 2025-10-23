@@ -22,7 +22,7 @@ const petJudger = (petBreed, petName) => {
     console.log(`I love cats! ${petName} is so cute!`)
   } else if (petBreed === 'turtle') {
     console.log(`Who doesn't love a good turtle? ${petName} is the tops.`)
-  } else if (petBreed === "snake") {
+  } else if (petBreed === 'snake') {
     console.log(`Not a fan, please take ${petName} and leave.`)
   } else {
     console.log('What an...interesting pet.')
@@ -45,7 +45,7 @@ const loopFromOneUpToAnother = (firstNum, secondNum) => {
 
 const shoutEveryLetterForLoop = (str) => {
   for (const char of str) {
-    console.log(char.toUpperCase() + '!')
+    console.log(`${char.toUpperCase()}!`)
   }
 };
 
@@ -66,12 +66,11 @@ const letterCaseCounts = (str) => {
     } else {
       neither++;
     }
-
   }
   return {
     lowerCase,
     upperCase,
-    neither
+    neither,
   }
 };
 
