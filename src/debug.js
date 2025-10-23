@@ -13,6 +13,7 @@
 
 const fixVariables = (temp) => {
   let msg;
+
   if (temp < 30) {
     msg = 'Pretty chilly.';
   } else if (temp < 70) {
@@ -22,8 +23,10 @@ const fixVariables = (temp) => {
   } else {
     msg = 'I will die of heat.';
   }
-  return `${msg}And that's how I feel about the temp!`;
+  return msg;
+
 };
+
 // ============================================
 // Question 2: doubleAllItemsPurely
 // ============================================
@@ -47,7 +50,7 @@ const doubleAllItemsPurely = (arr) => {
 
 const sumArray = (nums) => {
   let sum = 0;
-  for (let i = 1; i < nums.length; i++) {
+  for (let i = 0; i < nums.length; i++) {
     sum += nums[i];
   }
   return sum;

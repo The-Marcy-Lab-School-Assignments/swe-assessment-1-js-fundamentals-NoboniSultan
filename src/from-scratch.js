@@ -82,7 +82,16 @@ const letterCaseCounts = (str) => {
 // ============================================
 
 const getNamesOfGreedyGnomes = (gnomes) => {
-  // Your code here
+  let greedyNames = [];
+
+  for (let i = 0; i < gnomes.length; i++) {
+    let gnome = gnomes[i];
+
+    if (gnome.stolenDecorations.length > 1) {
+      greedyNames.push(gnome.name);
+    }
+  }
+  return greedyNames;
 };
 
 // ============================================
