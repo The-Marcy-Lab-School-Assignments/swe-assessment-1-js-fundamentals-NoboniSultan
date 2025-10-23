@@ -15,17 +15,17 @@
 
 const petJudger = (petBreed, petName) => {
   if (!petBreed || !petName) {
-    console.log("Missing information. Please provide a valid pet.")
-  } else if (petBreed === "dog") {
+    console.log('Missing information. Please provide a valid pet.')
+  } else if (petBreed === 'dog') {
     console.log(`I love dogs! ${petName} is so cute!`)
-  } else if (petBreed === "cat") {
+  } else if (petBreed === 'cat') {
     console.log(`I love cats! ${petName} is so cute!`)
-  } else if (petBreed === "turtle") {
+  } else if (petBreed === 'turtle') {
     console.log(`Who doesn't love a good turtle? ${petName} is the tops.`)
   } else if (petBreed === "snake") {
     console.log(`Not a fan, please take ${petName} and leave.`)
   } else {
-    console.log("What an...interesting pet.")
+    console.log('What an...interesting pet.')
   }
 };
 
@@ -38,8 +38,6 @@ const loopFromOneUpToAnother = (firstNum, secondNum) => {
     console.log(i);
   }
 };
-
-
 
 // ============================================
 // Question 3: shoutEveryLetterForLoop
@@ -82,10 +80,10 @@ const letterCaseCounts = (str) => {
 // ============================================
 
 const getNamesOfGreedyGnomes = (gnomes) => {
-  let greedyNames = [];
+  const greedyNames = [];
 
   for (let i = 0; i < gnomes.length; i++) {
-    let gnome = gnomes[i];
+    const gnome = gnomes[i];
 
     if (gnome.stolenDecorations.length > 1) {
       greedyNames.push(gnome.name);
